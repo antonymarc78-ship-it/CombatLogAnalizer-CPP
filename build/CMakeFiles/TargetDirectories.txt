@@ -1,0 +1,2 @@
+C:/Users/bater/OneDrive/Escritorio/Productividad (fuera de la u)/Programacion en c++/proyecto1/build/CMakeFiles/edit_cache.dir
+C:/Users/bater/OneDrive/Escritorio/Productividad (fuera de la u)/Programacion en c++/proyecto1/build/CMakeFiles/rebuild_cache.dir

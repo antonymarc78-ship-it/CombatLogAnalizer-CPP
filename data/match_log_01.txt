@@ -1,0 +1,6 @@
+JugadorA,JugadorB,150
+JugadorC,JugadorA,40
+JugadorB,JugadorC,105
+JugadorA,JugadorC,45
+JugadorB,JugadorA,120
+JugadorC,JugadorB,30
